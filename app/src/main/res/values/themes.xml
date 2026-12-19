@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DAMA" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#07070A</item>
+        <item name="android:navigationBarColor">#07070A</item>
+        <item name="android:windowBackground">#07070A</item>
+    </style>
+
+    <style name="Theme.DAMA.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#07070A</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_dama_mark</item>
+        <item name="windowSplashScreenIconBackgroundColor">#07070A</item>
+        <item name="postSplashScreenTheme">@style/Theme.DAMA</item>
+    </style>
+</resources>

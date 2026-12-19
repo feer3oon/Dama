@@ -1,0 +1,2 @@
+-keep class com.svtam.videoeditor.data.** { *; }
+-keepattributes *Annotation*, InnerClasses
